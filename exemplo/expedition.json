@@ -1,0 +1,34 @@
+{
+  "days": [
+    {
+      "sleepAlt": 2800,
+      "highAlt": 3200
+    },
+    {
+      "sleepAlt": 3300,
+      "highAlt": 3700
+    },
+    {
+      "sleepAlt": 3300,
+      "highAlt": 3900
+    },
+    {
+      "sleepAlt": 3800,
+      "highAlt": 4300
+    },
+    {
+      "sleepAlt": 4300,
+      "highAlt": 4800
+    },
+    {
+      "sleepAlt": 4300,
+      "highAlt": 5200
+    },
+    {
+      "sleepAlt": 4800,
+      "highAlt": 5895
+    }
+  ],
+  "gearKg": 64,
+  "team": 4
+}
